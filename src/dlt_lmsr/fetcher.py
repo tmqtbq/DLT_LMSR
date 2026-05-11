@@ -61,7 +61,8 @@ def fetch_from_500(
     params = {}
     # 若调用方未显式传入,自动覆盖 2007 至今
     params["start"] = start or "07001"
-    params["end"] = end or "25999"
+    # 覆盖到下一年末,保证能拿到当年度的最新一期
+    params["end"] = end or "26999"
     headers = {"User-Agent": _UA, "Referer": "https://datachart.500.com/dlt/"}
     resp = requests.get(_500_URL, params=params, headers=headers, timeout=timeout)
     resp.raise_for_status()
