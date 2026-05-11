@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+# 数据缓存默认忽略,仓库轻量
+data/*.csv
+!data/.gitkeep
+reports/
+.DS_Store

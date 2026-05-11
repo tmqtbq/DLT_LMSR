@@ -1,0 +1,7 @@
+click>=8.1
+numpy>=1.26
+pandas>=2.1
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=4.9
+rich>=13.7

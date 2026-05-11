@@ -1,0 +1,28 @@
+[project]
+name = "dlt-lmsr"
+version = "0.1.0"
+description = "中国体彩大乐透号码概率建模与低效信号检测系统(基于 LMSR softmax 思路)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "lxml>=4.9",
+    "rich>=13.7",
+]
+
+[project.scripts]
+dlt = "dlt_lmsr.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"
